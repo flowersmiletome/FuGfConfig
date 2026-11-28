@@ -57,7 +57,7 @@
 *.wegame.com = server:https://doh.pub/dns-query
 *.wegame.com.cn = server:https://doh.pub/dns-query
 # 拦截：PCDN 统计上报（公开 DNS 查不到），指到本地直接失败，不走代理
-apd-pcd-nwxstat.teg.tencent-cloud.net = 127.0.0.1
+apd-pcdnwxstat.teg.tencent-cloud.net = 127.0.0.1
 ## bilibili
 *.bilibili.com = server:https://doh.pub/dns-query
 *.bilivideo.com = server:https://doh.pub/dns-query
