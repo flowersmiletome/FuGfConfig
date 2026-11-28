@@ -1,6 +1,6 @@
-# 本次更新：Muse 2026-11-28，新增内容以 [Muse] 标记
+# 本次更新：Muse 2026-11-28；新增段以 [Muse 新增 2026-11-28] 标记，原有段的新增规则在段尾以 [Muse 更新 2026-11-28] 注释说明
 [Host]
-## 米忽悠 [Muse 更新 2026-11-28]
+## 米忽悠
 *.bh3.com = server:https://doh.pub/dns-query
 *.mihoyo.com = server:https://doh.pub/dns-query
 *.yuanshen.com = server:https://doh.pub/dns-query
@@ -8,7 +8,8 @@
 *.hoyoverse.com = server:https://doh.pub/dns-query
 *.honkaiimpact3.com = server:https://doh.pub/dns-query
 *.zenlesszonezero.com = server:https://doh.pub/dns-query
-## 阿里系 [Muse 更新 2026-11-28]
+# [Muse 更新 2026-11-28] 本段新增 3 条
+## 阿里系
 *.taobao.com = server:https://dns.alidns.com/dns-query
 *.tmall.com = server:https://dns.alidns.com/dns-query
 *.alipay.com = server:https://dns.alidns.com/dns-query
@@ -31,7 +32,8 @@
 *.ykimg.com = server:https://dns.alidns.com/dns-query
 *.uc.cn = server:https://dns.alidns.com/dns-query
 *.hellobike.com = server:https://dns.alidns.com/dns-query
-## 腾讯系 [Muse 更新 2026-11-28]
+# [Muse 更新 2026-11-28] 本段新增 16 条
+## 腾讯系
 *.qq.com = server:https://doh.pub/dns-query
 *.tencent.com = server:https://doh.pub/dns-query
 *.weixin.com = server:https://doh.pub/dns-query
@@ -48,7 +50,8 @@
 *.tencentmusic.com = server:https://doh.pub/dns-query
 *.wegame.com = server:https://doh.pub/dns-query
 *.wegame.com.cn = server:https://doh.pub/dns-query
-## bilibili [Muse 更新 2026-11-28]
+# [Muse 更新 2026-11-28] 本段新增 5 条
+## bilibili
 *.bilibili.com = server:https://doh.pub/dns-query
 *.bilivideo.com = server:https://doh.pub/dns-query
 *.bilivideo.cn = server:https://doh.pub/dns-query
@@ -59,7 +62,8 @@ b23.tv = server:https://doh.pub/dns-query
 *.static.geetest.com = server:https://doh.pub/dns-query
 *.acgvideo.com = server:https://doh.pub/dns-query
 *.biligame.com = server:https://doh.pub/dns-query
-## sina [Muse 更新 2026-11-28]
+# [Muse 更新 2026-11-28] 本段新增 2 条
+## sina
 *.weibo.com = server:https://doh.pub/dns-query
 *.miaopai.com = server:https://doh.pub/dns-query
 weibo.com = server:https://doh.pub/dns-query
@@ -71,6 +75,7 @@ weibo.com = server:https://doh.pub/dns-query
 *.sinaimg.cn = server:https://doh.pub/dns-query
 *.sina.com = server:https://doh.pub/dns-query
 *.sina.cn = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 3 条
 ## zhihu
 *.zhihu.com = server:https://doh.pub/dns-query
 *.zhimg.com = server:https://doh.pub/dns-query
@@ -79,7 +84,7 @@ weibo.com = server:https://doh.pub/dns-query
 ## 喜马拉雅
 *.xmcdn.com = server:https://doh.pub/dns-query
 *.ximalaya.com = server:https://doh.pub/dns-query
-## xiaomi [Muse 更新 2026-11-28]
+## xiaomi
 *.xiaomi.com = server:https://doh.pub/dns-query
 *.mi.com = server:https://doh.pub/dns-query
 *.miwifi.com = server:https://doh.pub/dns-query
@@ -91,30 +96,33 @@ weibo.com = server:https://doh.pub/dns-query
 *.douban.com = server:https://doh.pub/dns-query
 *.doubanio.com = server:https://doh.pub/dns-query
 *.douc.cc = server:https://doh.pub/dns-query
-## baidu [Muse 更新 2026-11-28]
+# [Muse 更新 2026-11-28] 本段新增 4 条
+## baidu
 *.baidu.com = server:https://doh.pub/dns-query
 *.bdimg.com = server:https://doh.pub/dns-query
 *.bdstatic.com = server:https://doh.pub/dns-query
 *.bcebos.com = server:https://doh.pub/dns-query
 *.baidubce.com = server:https://doh.pub/dns-query
 *.baidustatic.com = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 2 条
 ## nga
 #*.nga.178.com = server:https://doh.pub/dns-query
 *.ngacn.cc = server:https://doh.pub/dns-query
 *.178.com = server:https://doh.pub/dns-query
-## jd [Muse 更新 2026-11-28]
+## jd
 *.jd.com = server:https://doh.pub/dns-query
 *.jdcloud.com = server:https://doh.pub/dns-query
 *.jd.hk = server:https://doh.pub/dns-query
 *.360buyimg.com = server:https://doh.pub/dns-query
 *.jdpay.com = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 1 条
 ## 爱奇艺
 *.iqiyi.com = server:https://doh.pub/dns-query
 *.qiyi.com = server:https://doh.pub/dns-query
 *.iqiyipic.com = server:https://doh.pub/dns-query
 *.qiyipic.com = server:https://doh.pub/dns-query
 *.ppsimg.com = server:https://doh.pub/dns-query
-## 其他 [Muse 更新 2026-11-28]
+## 其他
 *.caiyunapp.com = server:https://doh.pub/dns-query
 *.gov.cn = server:https://doh.pub/dns-query
 ## 字节跳动 [Muse 新增 2026-11-28]
