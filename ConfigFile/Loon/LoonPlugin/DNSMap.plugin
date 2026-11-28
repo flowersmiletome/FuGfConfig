@@ -5,10 +5,10 @@
 *.mihoyo.com = server:https://doh.pub/dns-query
 *.yuanshen.com = server:https://doh.pub/dns-query
 *-os.yuanshen.com = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 3 条
 *.hoyoverse.com = server:https://doh.pub/dns-query
 *.honkaiimpact3.com = server:https://doh.pub/dns-query
 *.zenlesszonezero.com = server:https://doh.pub/dns-query
-# [Muse 更新 2026-11-28] 本段新增 3 条
 ## 阿里系
 *.taobao.com = server:https://dns.alidns.com/dns-query
 *.tmall.com = server:https://dns.alidns.com/dns-query
@@ -16,6 +16,7 @@
 *.alicdn.com = server:https://dns.alidns.com/dns-query
 *.aliyun.com = server:https://dns.alidns.com/dns-query
 *.aliyundrive.com = server:https://dns.alidns.com/dns-query
+# [Muse 更新 2026-11-28] 本段新增 16 条
 *.alibaba.com = server:https://dns.alidns.com/dns-query
 *.alibabacloud.com = server:https://dns.alidns.com/dns-query
 *.1688.com = server:https://dns.alidns.com/dns-query
@@ -32,7 +33,6 @@
 *.ykimg.com = server:https://dns.alidns.com/dns-query
 *.uc.cn = server:https://dns.alidns.com/dns-query
 *.hellobike.com = server:https://dns.alidns.com/dns-query
-# [Muse 更新 2026-11-28] 本段新增 16 条
 ## 腾讯系
 *.qq.com = server:https://doh.pub/dns-query
 *.tencent.com = server:https://doh.pub/dns-query
@@ -45,12 +45,12 @@
 *.gcloudsdk.com = server:https://doh.pub/dns-query
 *.qpic.cn = server:https://doh.pub/dns-query
 *.qlogo.cn = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 5 条
 *.qcloud.com = server:https://doh.pub/dns-query
 *.tencentcloud.com = server:https://doh.pub/dns-query
 *.tencentmusic.com = server:https://doh.pub/dns-query
 *.wegame.com = server:https://doh.pub/dns-query
 *.wegame.com.cn = server:https://doh.pub/dns-query
-# [Muse 更新 2026-11-28] 本段新增 5 条
 ## bilibili
 *.bilibili.com = server:https://doh.pub/dns-query
 *.bilivideo.com = server:https://doh.pub/dns-query
@@ -60,9 +60,9 @@
 b23.tv = server:https://doh.pub/dns-query
 *.biliapi.net = server:https://doh.pub/dns-query
 *.static.geetest.com = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 2 条
 *.acgvideo.com = server:https://doh.pub/dns-query
 *.biligame.com = server:https://doh.pub/dns-query
-# [Muse 更新 2026-11-28] 本段新增 2 条
 ## sina
 *.weibo.com = server:https://doh.pub/dns-query
 *.miaopai.com = server:https://doh.pub/dns-query
@@ -72,10 +72,10 @@ weibo.com = server:https://doh.pub/dns-query
 *.sinaimg.com = server:https://doh.pub/dns-query
 *.sina.com.cn = server:https://doh.pub/dns-query
 *.sinajs.cn = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 3 条
 *.sinaimg.cn = server:https://doh.pub/dns-query
 *.sina.com = server:https://doh.pub/dns-query
 *.sina.cn = server:https://doh.pub/dns-query
-# [Muse 更新 2026-11-28] 本段新增 3 条
 ## zhihu
 *.zhihu.com = server:https://doh.pub/dns-query
 *.zhimg.com = server:https://doh.pub/dns-query
@@ -88,23 +88,23 @@ weibo.com = server:https://doh.pub/dns-query
 *.xiaomi.com = server:https://doh.pub/dns-query
 *.mi.com = server:https://doh.pub/dns-query
 *.miwifi.com = server:https://doh.pub/dns-query
-*.miui.com = server:https://doh.pub/dns-query
-*.xiaomi.net = server:https://doh.pub/dns-query
-*.mi-img.com = server:https://doh.pub/dns-query
-*.mifile.cn = server:https://doh.pub/dns-query
 # douban
 *.douban.com = server:https://doh.pub/dns-query
 *.doubanio.com = server:https://doh.pub/dns-query
 *.douc.cc = server:https://doh.pub/dns-query
 # [Muse 更新 2026-11-28] 本段新增 4 条
+*.miui.com = server:https://doh.pub/dns-query
+*.xiaomi.net = server:https://doh.pub/dns-query
+*.mi-img.com = server:https://doh.pub/dns-query
+*.mifile.cn = server:https://doh.pub/dns-query
 ## baidu
 *.baidu.com = server:https://doh.pub/dns-query
 *.bdimg.com = server:https://doh.pub/dns-query
 *.bdstatic.com = server:https://doh.pub/dns-query
 *.bcebos.com = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 2 条
 *.baidubce.com = server:https://doh.pub/dns-query
 *.baidustatic.com = server:https://doh.pub/dns-query
-# [Muse 更新 2026-11-28] 本段新增 2 条
 ## nga
 #*.nga.178.com = server:https://doh.pub/dns-query
 *.ngacn.cc = server:https://doh.pub/dns-query
@@ -114,8 +114,8 @@ weibo.com = server:https://doh.pub/dns-query
 *.jdcloud.com = server:https://doh.pub/dns-query
 *.jd.hk = server:https://doh.pub/dns-query
 *.360buyimg.com = server:https://doh.pub/dns-query
-*.jdpay.com = server:https://doh.pub/dns-query
 # [Muse 更新 2026-11-28] 本段新增 1 条
+*.jdpay.com = server:https://doh.pub/dns-query
 ## 爱奇艺
 *.iqiyi.com = server:https://doh.pub/dns-query
 *.qiyi.com = server:https://doh.pub/dns-query
