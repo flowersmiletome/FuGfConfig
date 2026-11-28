@@ -99,3 +99,7 @@ weibo.com = server:https://doh.pub/dns-query
 
 ## 抖音 / 字节跳动
 mon0-misc-lf.amemv.com = server:https://223.5.5.5/dns-query
+
+## 腾讯图片 / 头像 CDN
+*.qpic.cn = server:https://doh.pub/dns-query
+*.qlogo.cn = server:https://doh.pub/dns-query
