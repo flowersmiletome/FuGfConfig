@@ -16,7 +16,9 @@
 *.alicdn.com = server:https://dns.alidns.com/dns-query
 *.aliyun.com = server:https://dns.alidns.com/dns-query
 *.aliyundrive.com = server:https://dns.alidns.com/dns-query
-# [Muse 更新 2026-11-28] 本段新增 16 条
+# [Muse 更新 2026-11-28] 本段新增 18 条
+*.taopiaopiao.com = server:https://doh.pub/dns-query
+*.yuque.com = server:https://doh.pub/dns-query
 *.alibaba.com = server:https://dns.alidns.com/dns-query
 *.alibabacloud.com = server:https://dns.alidns.com/dns-query
 *.1688.com = server:https://dns.alidns.com/dns-query
@@ -45,7 +47,10 @@
 *.gcloudsdk.com = server:https://doh.pub/dns-query
 *.qpic.cn = server:https://doh.pub/dns-query
 *.qlogo.cn = server:https://doh.pub/dns-query
-# [Muse 更新 2026-11-28] 本段新增 5 条
+# [Muse 更新 2026-11-28] 本段新增 8 条
+*.qidian.com = server:https://doh.pub/dns-query
+*.yuewen.com = server:https://doh.pub/dns-query
+*.weishi.com = server:https://doh.pub/dns-query
 *.qcloud.com = server:https://doh.pub/dns-query
 *.tencentcloud.com = server:https://doh.pub/dns-query
 *.tencentmusic.com = server:https://doh.pub/dns-query
@@ -88,15 +93,15 @@ weibo.com = server:https://doh.pub/dns-query
 *.xiaomi.com = server:https://doh.pub/dns-query
 *.mi.com = server:https://doh.pub/dns-query
 *.miwifi.com = server:https://doh.pub/dns-query
-# douban
-*.douban.com = server:https://doh.pub/dns-query
-*.doubanio.com = server:https://doh.pub/dns-query
-*.douc.cc = server:https://doh.pub/dns-query
 # [Muse 更新 2026-11-28] 本段新增 4 条
 *.miui.com = server:https://doh.pub/dns-query
 *.xiaomi.net = server:https://doh.pub/dns-query
 *.mi-img.com = server:https://doh.pub/dns-query
 *.mifile.cn = server:https://doh.pub/dns-query
+## douban
+*.douban.com = server:https://doh.pub/dns-query
+*.doubanio.com = server:https://doh.pub/dns-query
+*.douc.cc = server:https://doh.pub/dns-query
 ## baidu
 *.baidu.com = server:https://doh.pub/dns-query
 *.bdimg.com = server:https://doh.pub/dns-query
@@ -142,6 +147,7 @@ weibo.com = server:https://doh.pub/dns-query
 *.feishu.cn = server:https://doh.pub/dns-query
 *.volcengine.com = server:https://doh.pub/dns-query
 *.jianying.com = server:https://doh.pub/dns-query
+*.doubao.com = server:https://doh.pub/dns-query
 ## 美团系 [Muse 新增 2026-11-28]
 *.meituan.com = server:https://doh.pub/dns-query
 *.meituan.net = server:https://doh.pub/dns-query
@@ -203,6 +209,7 @@ weibo.com = server:https://doh.pub/dns-query
 *.jianshu.com = server:https://doh.pub/dns-query
 *.hupu.com = server:https://doh.pub/dns-query
 *.smzdm.com = server:https://doh.pub/dns-query
+*.dongqiudi.com = server:https://doh.pub/dns-query
 ## 电商其他 [Muse 新增 2026-11-28]
 *.suning.com = server:https://doh.pub/dns-query
 *.vip.com = server:https://doh.pub/dns-query
@@ -237,6 +244,8 @@ weibo.com = server:https://doh.pub/dns-query
 *.cmbc.com.cn = server:https://doh.pub/dns-query
 *.spdb.com.cn = server:https://doh.pub/dns-query
 *.pingan.com = server:https://doh.pub/dns-query
+*.eastmoney.com = server:https://doh.pub/dns-query
+*.xueqiu.com = server:https://doh.pub/dns-query
 ## 运营商 [Muse 新增 2026-11-28]
 *.10010.com = server:https://doh.pub/dns-query
 *.10010.cn = server:https://doh.pub/dns-query
@@ -271,6 +280,39 @@ weibo.com = server:https://doh.pub/dns-query
 *.wanmei.com = server:https://doh.pub/dns-query
 *.lilithgames.com = server:https://doh.pub/dns-query
 *.xishanju.com = server:https://doh.pub/dns-query
+*.4399.com = server:https://doh.pub/dns-query
+*.37.com = server:https://doh.pub/dns-query
+*.37games.com = server:https://doh.pub/dns-query
+## AI / 大模型 [Muse 新增 2026-11-28]
+*.deepseek.com = server:https://doh.pub/dns-query
+*.kimi.com = server:https://doh.pub/dns-query
+## 办公 [Muse 新增 2026-11-28]
+*.wps.com = server:https://doh.pub/dns-query
+*.kingsoft.com = server:https://doh.pub/dns-query
+*.shimo.im = server:https://doh.pub/dns-query
+## 安全 [Muse 新增 2026-11-28]
+*.360.com = server:https://doh.pub/dns-query
+*.360safe.com = server:https://doh.pub/dns-query
+## 汽车 [Muse 新增 2026-11-28]
+*.bitauto.com = server:https://doh.pub/dns-query
+*.dongchedi.com = server:https://doh.pub/dns-query
+*.nio.com = server:https://doh.pub/dns-query
+*.xiaopeng.com = server:https://doh.pub/dns-query
+*.lixiang.com = server:https://doh.pub/dns-query
+*.byd.com = server:https://doh.pub/dns-query
+## 手机厂商 [Muse 新增 2026-11-28]
+*.oppo.com = server:https://doh.pub/dns-query
+*.vivo.com = server:https://doh.pub/dns-query
+*.honor.com = server:https://doh.pub/dns-query
+## 物流 / 快递 [Muse 新增 2026-11-28]
+*.sf-express.com = server:https://doh.pub/dns-query
+*.zto.com = server:https://doh.pub/dns-query
+*.yundaex.com = server:https://doh.pub/dns-query
+## 社交 [Muse 新增 2026-11-28]
+*.immomo.com = server:https://doh.pub/dns-query
+*.tantanapp.com = server:https://doh.pub/dns-query
+## 工具 [Muse 新增 2026-11-28]
+*.xunlei.com = server:https://doh.pub/dns-query
 ## 全局
 *.cn = server:https://doh.pub/dns-query
 # ============================================================
