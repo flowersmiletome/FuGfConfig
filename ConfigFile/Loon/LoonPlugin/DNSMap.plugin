@@ -93,5 +93,9 @@ weibo.com = server:https://doh.pub/dns-query
 *.csdn.com = server:https://doh.pub/dns-query
 ## 全局
 *.cn = server:https://doh.pub/dns-query
-## 抖音 / 字节跳动（按实际 DNS 记录补充）
+# ============================================================
+# 以下为个人补充规则
+# ============================================================
+
+## 抖音 / 字节跳动
 mon0-misc-lf.amemv.com = server:https://223.5.5.5/dns-query
