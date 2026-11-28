@@ -130,6 +130,27 @@ weibo.com = server:https://doh.pub/dns-query
 ## 其他
 *.caiyunapp.com = server:https://doh.pub/dns-query
 *.gov.cn = server:https://doh.pub/dns-query
+# [Muse 更新 2026-11-28] 本段新增 20 条
+*.wps.com = server:https://doh.pub/dns-query
+*.kingsoft.com = server:https://doh.pub/dns-query
+*.shimo.im = server:https://doh.pub/dns-query
+*.360.com = server:https://doh.pub/dns-query
+*.360safe.com = server:https://doh.pub/dns-query
+*.bitauto.com = server:https://doh.pub/dns-query
+*.dongchedi.com = server:https://doh.pub/dns-query
+*.nio.com = server:https://doh.pub/dns-query
+*.xiaopeng.com = server:https://doh.pub/dns-query
+*.lixiang.com = server:https://doh.pub/dns-query
+*.byd.com = server:https://doh.pub/dns-query
+*.oppo.com = server:https://doh.pub/dns-query
+*.vivo.com = server:https://doh.pub/dns-query
+*.honor.com = server:https://doh.pub/dns-query
+*.sf-express.com = server:https://doh.pub/dns-query
+*.zto.com = server:https://doh.pub/dns-query
+*.yundaex.com = server:https://doh.pub/dns-query
+*.immomo.com = server:https://doh.pub/dns-query
+*.tantanapp.com = server:https://doh.pub/dns-query
+*.xunlei.com = server:https://doh.pub/dns-query
 ## 字节跳动 [Muse 新增 2026-11-28]
 *.bytedance.com = server:https://doh.pub/dns-query
 *.byteplus.com = server:https://doh.pub/dns-query
@@ -283,36 +304,9 @@ weibo.com = server:https://doh.pub/dns-query
 *.4399.com = server:https://doh.pub/dns-query
 *.37.com = server:https://doh.pub/dns-query
 *.37games.com = server:https://doh.pub/dns-query
-## AI / 大模型 [Muse 新增 2026-11-28]
+## 国内AI [Muse 新增 2026-11-28]
 *.deepseek.com = server:https://doh.pub/dns-query
 *.kimi.com = server:https://doh.pub/dns-query
-## 办公 [Muse 新增 2026-11-28]
-*.wps.com = server:https://doh.pub/dns-query
-*.kingsoft.com = server:https://doh.pub/dns-query
-*.shimo.im = server:https://doh.pub/dns-query
-## 安全 [Muse 新增 2026-11-28]
-*.360.com = server:https://doh.pub/dns-query
-*.360safe.com = server:https://doh.pub/dns-query
-## 汽车 [Muse 新增 2026-11-28]
-*.bitauto.com = server:https://doh.pub/dns-query
-*.dongchedi.com = server:https://doh.pub/dns-query
-*.nio.com = server:https://doh.pub/dns-query
-*.xiaopeng.com = server:https://doh.pub/dns-query
-*.lixiang.com = server:https://doh.pub/dns-query
-*.byd.com = server:https://doh.pub/dns-query
-## 手机厂商 [Muse 新增 2026-11-28]
-*.oppo.com = server:https://doh.pub/dns-query
-*.vivo.com = server:https://doh.pub/dns-query
-*.honor.com = server:https://doh.pub/dns-query
-## 物流 / 快递 [Muse 新增 2026-11-28]
-*.sf-express.com = server:https://doh.pub/dns-query
-*.zto.com = server:https://doh.pub/dns-query
-*.yundaex.com = server:https://doh.pub/dns-query
-## 社交 [Muse 新增 2026-11-28]
-*.immomo.com = server:https://doh.pub/dns-query
-*.tantanapp.com = server:https://doh.pub/dns-query
-## 工具 [Muse 新增 2026-11-28]
-*.xunlei.com = server:https://doh.pub/dns-query
 ## 全局
 *.cn = server:https://doh.pub/dns-query
 # ============================================================
