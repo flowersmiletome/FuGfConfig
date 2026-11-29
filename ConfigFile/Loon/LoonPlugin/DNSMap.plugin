@@ -242,6 +242,30 @@ weibo.com = server:https://doh.pub/dns-query
 *.91160.com = server:https://doh.pub/dns-query
 *.xywy.com = server:https://doh.pub/dns-query
 *.39.net = server:https://doh.pub/dns-query
+# [Muse 补充 2026-11-29] dnsmasq-china-list 常用域名；同时覆盖根域名和所有子域名
+cnblogs.com = server:https://doh.pub/dns-query
+*.cnblogs.com = server:https://doh.pub/dns-query
+gitee.com = server:https://doh.pub/dns-query
+*.gitee.com = server:https://doh.pub/dns-query
+gitee.io = server:https://doh.pub/dns-query
+*.gitee.io = server:https://doh.pub/dns-query
+gitcode.com = server:https://doh.pub/dns-query
+*.gitcode.com = server:https://doh.pub/dns-query
+oschina.com = server:https://doh.pub/dns-query
+*.oschina.com = server:https://doh.pub/dns-query
+oschina.net = server:https://doh.pub/dns-query
+*.oschina.net = server:https://doh.pub/dns-query
+segmentfault.com = server:https://doh.pub/dns-query
+*.segmentfault.com = server:https://doh.pub/dns-query
+51cto.com = server:https://doh.pub/dns-query
+*.51cto.com = server:https://doh.pub/dns-query
+chinaunicom.com = server:https://doh.pub/dns-query
+*.chinaunicom.com = server:https://doh.pub/dns-query
+juejin.im = server:https://doh.pub/dns-query
+*.juejin.im = server:https://doh.pub/dns-query
+csdn.net = server:https://doh.pub/dns-query
+*.csdn.net = server:https://doh.pub/dns-query
+
 ## 字节跳动 [Muse 新增 2026-11-28]
 *.bytedance.com = server:https://doh.pub/dns-query
 *.byteplus.com = server:https://doh.pub/dns-query
