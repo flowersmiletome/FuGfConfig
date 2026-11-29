@@ -172,6 +172,7 @@ weibo.com = server:https://doh.pub/dns-query
 *.jianying.com = server:https://doh.pub/dns-query
 *.doubao.com = server:https://doh.pub/dns-query
 *.douyincdn.com = server:https://dns.alidns.com/dns-query
+*.amemv.com = server:https://doh.pub/dns-query
 ## 美团系 [Muse 新增 2026-11-28]
 *.meituan.com = server:https://doh.pub/dns-query
 *.meituan.net = server:https://doh.pub/dns-query
